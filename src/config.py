@@ -84,12 +84,14 @@ EXP6_S0 = 1.0  # initial price in the smile experiment (Proposition 3.16)
 EXP6_LEVELS = (2, 3, 4, 5, 6)  # dyadic levels m of the smile approximation
 EXP6_STRIKES = tuple(0.3 + 0.05 * i for i in range(0, 37))  # strike grid for the sup-norm error
 EXP6_LOGNORMAL_SIGMA = 0.3  # log-vol of the lognormal target law rho (mean one); not specified in the paper
-EXP6_TWO_POINT_TARGET = ((0.7, 1.9), (0.8, 0.2))  # two-point target law: values, probabilities (mean = 1)
+EXP6_TWO_POINT_TARGET = ((0.8, 1.8), (0.8, 0.2))  # two-point target law: values, probabilities (mean = 1)
 EXP6_SKEW_WEIGHTS = (0.85, 0.15)  # weights of the left-skewed lognormal-mixture target law
 EXP6_SKEW_MEANS = (1.06, 0.66)  # component means of the skewed target; 0.85*1.06 + 0.15*0.66 = 1 (mean one)
 EXP6_SKEW_VOLS = (0.2, 0.5)  # component log-volatilities of the skewed target
 EXP6_D_START = 0.5  # initial spacing D of the atoms, doubled until E|Lambda - L_m| <= 2^-m
 EXP6_D_MAX = 1e4  # upper cap of D
+EXP6_D_MC_DRAWS = 20_000  # Monte Carlo draws (Z, J) used to estimate E|Lambda(T, X_T) - L_m| when selecting D_m; not specified in the paper
+EXP6_SMILE_STRIKE_IV = (0.8, 0.9, 1.0, 1.1, 1.2)  # strikes at which implied smiles are tabulated (S_0 = 1); not specified in the paper
 EXP6_ATM_MATURITIES = (1.0, 2.0, 5.0, 10.0, 20.0, 50.0, 100.0)  # maturities of the ATM-decay test
 EXP6_GAUSS_V = 0.5  # v of the Gaussian pair nu_q = N(0, v), nu_alpha = N(m, v)
 EXP6_GAUSS_M = 1.0  # m of the Gaussian pair

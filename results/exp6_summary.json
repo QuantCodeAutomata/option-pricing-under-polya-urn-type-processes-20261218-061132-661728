@@ -1,0 +1,46 @@
+{
+  "sup_error_by_m": {
+    "lognormal": [
+      0.06381207182046929,
+      0.01546194806580023,
+      0.007367603090139846,
+      0.0025603167062329957,
+      0.001270173449226946
+    ],
+    "two_point": [
+      0.08708622149118134,
+      0.05256702477976988,
+      0.025848319683350607,
+      0.013456461339911185,
+      0.006462992630617004
+    ],
+    "left_skewed_mixture": [
+      0.05420177077403927,
+      0.013488498803168936,
+      0.006011489121209301,
+      0.001967594887479957,
+      0.0010824144407822387
+    ]
+  },
+  "sup_error_decreases_with_m": {
+    "lognormal": true,
+    "two_point": true,
+    "left_skewed_mixture": true
+  },
+  "gaussian_implied_vol_range": 6.661338147750939e-16,
+  "mixture_implied_vol_range": 0.07243683546137436,
+  "skewed_target_implied_vol_low_minus_high_strike": 0.07110391231245358,
+  "skewed_construction_implied_vol_low_minus_high_strike": 0.07107129431895645,
+  "atm_limit_gap_at_largest_T": {
+    "gaussian": 0.013933478345085293,
+    "finite_support": 5.551115123125783e-16
+  },
+  "price_minus_c_inf_at_largest_T": {
+    "gaussian": -0.00433972920661474,
+    "finite_support": 1.1102230246251565e-16
+  },
+  "Sigma_ATM_over_sqrtT_at_largest_T": {
+    "gaussian": 0.140028008402801,
+    "finite_support": 0.03782368525455853
+  }
+}
