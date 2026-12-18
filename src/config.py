@@ -67,9 +67,9 @@ EXP5_MIX_THETA = (-1.0, 0.0, 1.0)  # point-mass prior atoms for the state-depend
 EXP5_MIX_W_Q = (0.25, 0.5, 0.25)  # weights of nu_q
 EXP5_MIX_RATIO = (0.4, 1.0, 1.6)  # unnormalised w'_i / w_i, non-decreasing (likelihood-ratio order)
 EXP5_TAK_ALPHA = (0.5, 1.0)  # mean and variance of nu_alpha in the Takaoka contrast case nu_q = delta_0
-EXP5_PATHS_PAPER = 100_000  # simulated paths (task minimum 1e5)
+EXP5_PATHS_PAPER = 100_000  # simulated paths; not specified in the paper
 EXP5_PATHS_RUN = 100_000
-EXP5_STEPS_PAPER = 500  # time steps per path (task minimum 500)
+EXP5_STEPS_PAPER = 500  # time steps per path; not specified in the paper
 EXP5_STEPS_RUN = 500
 EXP5_LEARNING_HORIZON = 50.0  # horizon of the learning convergence test S_t -> S_0 g(theta); not specified in the paper
 EXP5_LEARNING_STEPS = 2000  # time steps of the long-horizon simulation

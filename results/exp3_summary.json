@@ -8,10 +8,10 @@
     "b": 5,
     "n_pairs_separation": 200,
     "n_pairs_bruteforce": 5,
-    "seconds_N_Phi_once": 0.32092738699998336,
-    "seconds_per_pair_separation": 0.00020401078999952914,
-    "seconds_per_pair_bruteforce": 1.0891285380000226,
-    "speedup_per_pair": 5338.583013195215,
+    "seconds_N_Phi_once": 0.336846868000066,
+    "seconds_per_pair_separation": 0.00020092996499897708,
+    "seconds_per_pair_bruteforce": 1.1227988663999895,
+    "speedup_per_pair": 5588.011058508399,
     "max_abs_diff_vs_bruteforce": 3.481659405224491e-12
   },
   "implied_positive": [
