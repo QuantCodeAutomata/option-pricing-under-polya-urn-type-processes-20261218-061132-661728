@@ -104,11 +104,11 @@ EXP6_MIXTURE_SMILE_RATIO = (0.3, 1.0, 1.7)
 
 # ----- exp_7: functional convergence (Section 3.6) -----
 EXP7_N_VALUES = (50, 100, 200, 400, 800)  # numbers of steps n
-EXP7_PATHS_PAPER = 400_000  # Monte Carlo paths per estimate (task minimum 1e5)
-EXP7_PATHS_RUN = 200_000
+EXP7_PATHS_PAPER = 400_000  # Monte Carlo paths per estimate in the --full run; not specified in the paper
+EXP7_PATHS_RUN = 100_000  # Monte Carlo paths per estimate in the default run; not specified in the paper
 EXP7_REF_STEPS = 2000  # time steps of the continuous reference simulation
 EXP7_STRIKE = 100.0  # strike K of the Asian and barrier calls
-EXP7_LATTICE_BARRIERS = (0.1, 0.2)  # beta on the scaled lattice variable X (barrier b_n = ceil(beta / h_n))
+EXP7_LATTICE_BARRIERS = (0.1, 0.2, 1.0, 2.0)  # beta values (0.1, 0.2 and the wider 1.0, 2.0; not specified in the paper) on the scaled lattice variable X (barrier b_n = ceil(beta / h_n))
 EXP7_STOCK_BARRIERS = (110.0, 120.0)  # constant stock barriers B > S_0
 EXP7_KAPPA = 1.0  # kappa of the Beta-family tree
 EXP7_DELTA = 1.0  # delta of the Beta-family tree
@@ -117,3 +117,4 @@ EXP7_MIX_W_Q = (0.2, 0.5, 0.3)  # weights of nu_q
 EXP7_MIX_RATIO = (0.5, 1.0, 1.67)  # unnormalised w'_i / w_i
 EXP7_ATOM_EPS = (0.05, 0.02, 0.01, 0.005)  # relative widths of the window below B for the no-atom check
 EXP7_CHUNK = 20_000  # paths simulated per chunk (memory control)
+EXP7_ALIGNED_B = (10, 14, 20, 28, 40)  # integer barrier indices b with n = T b^2 / beta^2, so that beta / h_n = b exactly (no rounding)
