@@ -1,0 +1,11 @@
+{
+  "max_identity_residual_all_pairs": 1.1102230246251565e-14,
+  "all_pairs_admissible": true,
+  "max_classical_urn_error": 5.662137425588298e-15,
+  "quadrature_vs_closed_form": {
+    "depth": 20,
+    "max_abs_q_diff": 2.0110082488145054e-09,
+    "max_abs_alpha_diff": 2.55351295663786e-15
+  },
+  "tolerance": 1e-09
+}
