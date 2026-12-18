@@ -38,6 +38,7 @@ EXP3_ENUM_DEPTHS = (6, 10, 14, 18, 20)  # T <= 20 for brute-force enumeration of
 EXP3_BARRIERS = (2, 5, 10)  # lattice barrier levels b on R_t - W_t (Example 2.13)
 EXP3_REPRICE_DEPTH = 20  # depth of the repricing-speed comparison
 EXP3_REPRICE_PAIRS = 200  # number of (mu_q, mu_alpha) pairs repriced; not specified in the paper
+EXP3_REPRICE_BRUTE_PAIRS = 5  # pairs repriced by full path enumeration for the timing comparison; not specified in the paper
 EXP3_IMPLIED_N = 20  # maturity N of the implied-tree recovery (N <= 30 for conditioning)
 EXP3_GRID_CELLS = 200  # number of grid cells discretising [0, 1] for the moment problem; not specified in the paper
 EXP3_FEASIBILITY_TOL = 1e-8  # max |sum_j w_j B_kj - p_k| below which the moment problem is deemed feasible

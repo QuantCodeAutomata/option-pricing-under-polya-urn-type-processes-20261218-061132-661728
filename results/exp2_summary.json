@@ -1,0 +1,18 @@
+{
+  "mc_paths": 1000000,
+  "n_cases": 90,
+  "max_abs_err_thm29_vs_backward": 2.4158453015843406e-13,
+  "max_abs_err_thm26_vs_backward": 2.7000623958883807e-13,
+  "max_abs_digital_cf_vs_backward": 5.662137425588298e-15,
+  "max_abs_general_cf_vs_backward": 1.8207657603852567e-14,
+  "max_law_closed_vs_quadrature": 9.43689570931383e-15,
+  "max_abs_z_mc_thm29": 2.719418640732867,
+  "max_abs_z_mc_direct": 2.4290494856303937,
+  "frac_abs_z_below_3_thm29": 1.0,
+  "frac_abs_z_below_3_direct": 1.0,
+  "all_itm_sets_upper_intervals": true,
+  "max_path_prob_vs_moment": 1.3877787807814457e-17,
+  "max_likelihood_ratio_vs_price_rel": 4.884981308350689e-15,
+  "max_likelihood_ratio_vs_mixture_ratio": 5.329070518200751e-15,
+  "max_abs_martingale_error": 9.237055564881302e-13
+}

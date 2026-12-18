@@ -1,0 +1,59 @@
+{
+  "max_abs_err_EQ": 3.26405569239796e-14,
+  "max_abs_err_EQ_ST_Phi": 2.8563817977556027e-12,
+  "n_separation_cases": 175,
+  "max_reflection_count_diff": 0.0,
+  "calibration_speed": {
+    "T": 20,
+    "b": 5,
+    "n_pairs_separation": 200,
+    "n_pairs_bruteforce": 5,
+    "seconds_N_Phi_once": 0.32092738699998336,
+    "seconds_per_pair_separation": 0.00020401078999952914,
+    "seconds_per_pair_bruteforce": 1.0891285380000226,
+    "speedup_per_pair": 5338.583013195215,
+    "max_abs_diff_vs_bruteforce": 3.481659405224491e-12
+  },
+  "implied_positive": [
+    {
+      "case": "TwoPoint(0.4,0.6)",
+      "N": 20,
+      "grid_points": 201,
+      "residual_max_mu_q": 1.249000902703301e-16,
+      "residual_max_mu_alpha": 3.524958103184872e-15,
+      "feasible_mu_q": true,
+      "feasible_mu_alpha": true,
+      "max_abs_q_diff": 2.1649348980190553e-15,
+      "max_abs_alpha_diff": 6.217248937900877e-15,
+      "max_rel_terminal_price_diff": 1.0125233984581428e-13
+    },
+    {
+      "case": "Beta(2,2)/Beta(4,2)",
+      "N": 20,
+      "grid_points": 201,
+      "residual_max_mu_q": 9.119914892719017e-12,
+      "residual_max_mu_alpha": 1.0072435940866598e-11,
+      "feasible_mu_q": true,
+      "feasible_mu_alpha": true,
+      "max_abs_q_diff": 6.353439996331645e-11,
+      "max_abs_alpha_diff": 2.2233230256851755e-09,
+      "max_rel_terminal_price_diff": 1.923816994597871e-08
+    }
+  ],
+  "implied_negative": [
+    {
+      "case": "hypergeometric (N draws of 40 balls, 20 red)",
+      "N": 20,
+      "residual_max_mu_q": 0.07143181343413768,
+      "residual_l1_mu_q": 0.32075489375734123,
+      "feasible_mu_q": false
+    },
+    {
+      "case": "exactly N/2 ones",
+      "N": 20,
+      "residual_max_mu_q": 0.8238029479980469,
+      "residual_l1_mu_q": 1.6476058959960938,
+      "feasible_mu_q": false
+    }
+  ]
+}
