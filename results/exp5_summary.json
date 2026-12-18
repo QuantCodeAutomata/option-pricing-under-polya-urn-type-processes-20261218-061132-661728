@@ -1,0 +1,65 @@
+{
+  "n_paths": 100000,
+  "n_steps": 500,
+  "local_vol_paths": 100000,
+  "max_abs_z_martingale": 2.7535720603443514,
+  "qv_over_int_sigma2": {
+    "gaussian": 0.9995572257760049,
+    "point_mass_mixture": 0.9994658707578216,
+    "takaoka": 0.9994798446544426
+  },
+  "max_abs_sigma_vs_dlogLambda_dx": 1.786952807947273e-10,
+  "market_price_of_risk": {
+    "gaussian": {
+      "n_paths": 100000,
+      "n_steps": 500,
+      "max_abs_lambda_vs_dx_log_Hp_over_Hq": 1.2607648258722293e-10,
+      "E_P_dQdP": 1.0000241680918764,
+      "z_E_P_dQdP": 0.014751539275701202,
+      "E_P_dQdP_times_S_T": 100.10976203972739,
+      "z_E_P_dQdP_times_S_T": 0.6713056146597854,
+      "girsanov_log_density_mean_abs_err": 0.003669407327564239,
+      "girsanov_log_density_median_abs_err": 0.0030893904669738737,
+      "ito_log_S_mean_abs_err": 0.0005114321910195058,
+      "ito_log_S_median_abs_err": 0.0004342441160990751
+    },
+    "point_mass_mixture": {
+      "n_paths": 100000,
+      "n_steps": 500,
+      "max_abs_lambda_vs_dx_log_Hp_over_Hq": 5.111333752083613e-11,
+      "E_P_dQdP": 0.9990682566140583,
+      "z_E_P_dQdP": -1.195931451050562,
+      "E_P_dQdP_times_S_T": 99.97245343981658,
+      "z_E_P_dQdP_times_S_T": -0.8516042463930568,
+      "girsanov_log_density_mean_abs_err": 0.0030015658998103277,
+      "girsanov_log_density_median_abs_err": 0.002338133333019618,
+      "ito_log_S_mean_abs_err": 0.001787014700815787,
+      "ito_log_S_median_abs_err": 0.0014456759174104293
+    }
+  },
+  "learning": [
+    {
+      "case": "gaussian",
+      "L1_error_first_t": 0.9372992571772171,
+      "L1_error_last_t": 0.2181934095192024,
+      "last_t": 50.0
+    },
+    {
+      "case": "point_mass_mixture",
+      "L1_error_first_t": 0.3108744642396863,
+      "L1_error_last_t": 0.0004679879535912267,
+      "last_t": 50.0
+    }
+  ],
+  "max_abs_cov_formula_error": 3.80251385934115e-15,
+  "max_abs_S_equals_posterior_E_g_error": 1.9184653865522705e-12,
+  "kalman": {
+    "max_abs_sigma_vs_m_over_1_plus_vt": 2.220446049250313e-16,
+    "max_abs_sigma_vs_m_over_v_times_post_var": 8.881784197001252e-16,
+    "max_abs_post_var_vs_v_over_1_plus_vt": 3.885780586188048e-16,
+    "sigma_strictly_decreasing_in_t": true,
+    "sigma_state_independent": true
+  },
+  "local_vol_max_abs_z": 1.5549976130350156,
+  "local_vol_max_abs_err": 0.10107242380822612
+}

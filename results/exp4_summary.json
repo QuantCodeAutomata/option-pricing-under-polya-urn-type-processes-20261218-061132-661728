@@ -1,0 +1,39 @@
+{
+  "empirical_error_decay_exponent": {
+    "Beta(kappa=0.5,delta=0.5)": 1.0143349731952396,
+    "Beta(kappa=0.5,delta=1.0)": 1.022490100434494,
+    "Beta(kappa=1.0,delta=0.5)": 1.0056164809883295,
+    "Beta(kappa=1.0,delta=1.0)": 1.0390429224287978,
+    "Beta(kappa=2.0,delta=0.5)": 1.039370857496518,
+    "Beta(kappa=2.0,delta=1.0)": 0.9955239601823865,
+    "FiniteMixture(m=3)": 0.9714191610694844,
+    "Takaoka(mu_q=delta_1/2)": 0.9868368950051755,
+    "BS(theta0=0.3,sigma=0.4)": 1.0169366249131346
+  },
+  "max_abs_limit_vs_quadrature": 3.552713678800501e-14,
+  "max_abs_limit_vs_black_scholes": 1.4210854715202004e-14,
+  "max_abs_thm29_vs_backward": 2.7817748105007922e-11,
+  "error_at_largest_n": {
+    "Beta(kappa=0.5,delta=0.5)": 0.029404046151981333,
+    "Beta(kappa=0.5,delta=1.0)": 0.07795867261236111,
+    "Beta(kappa=1.0,delta=0.5)": 0.010500447124911716,
+    "Beta(kappa=1.0,delta=1.0)": 0.021694005904514313,
+    "Beta(kappa=2.0,delta=0.5)": 0.0037101470677569637,
+    "Beta(kappa=2.0,delta=1.0)": 0.008977731625634533,
+    "FiniteMixture(m=3)": 0.0015485024381547419,
+    "Takaoka(mu_q=delta_1/2)": 0.009235700890734222,
+    "BS(theta0=0.3,sigma=0.4)": 0.00676483984485543
+  },
+  "error_at_smallest_n": {
+    "Beta(kappa=0.5,delta=0.5)": 0.993949075839204,
+    "Beta(kappa=0.5,delta=1.0)": 2.773073799575215,
+    "Beta(kappa=1.0,delta=0.5)": 0.3434710704059043,
+    "Beta(kappa=1.0,delta=1.0)": 0.8272222737204658,
+    "Beta(kappa=2.0,delta=0.5)": 0.1283594962091854,
+    "Beta(kappa=2.0,delta=1.0)": 0.2864234157783372,
+    "FiniteMixture(m=3)": 0.053523602658231084,
+    "Takaoka(mu_q=delta_1/2)": 0.28583862253083936,
+    "BS(theta0=0.3,sigma=0.4)": 0.2435048962559847
+  },
+  "all_errors_decrease_from_smallest_to_largest_n": true
+}

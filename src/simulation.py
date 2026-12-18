@@ -76,3 +76,20 @@ def bridge_survival(X: np.ndarray, boundary: np.ndarray, dt: float) -> np.ndarra
     cross = np.exp(-2.0 * gap[:, :-1] * gap[:, 1:] / dt)
     surv = np.prod(1.0 - np.clip(cross, 0.0, 1.0), axis=1)
     return np.where(alive, surv, 0.0)
+
+
+def invert_lambda(q: Prior, a: Prior, t: float, levels: np.ndarray, x_max: float = 200.0, n_iter: int = 100) -> np.ndarray:
+    """Vectorised bisection for psi(t, s): the x with Lambda(t, x) = levels (Lambda increasing in x, Proposition 3.14).
+
+    Levels outside the range of Lambda(t, .) are returned as +/- x_max.
+    """
+    levels = np.asarray(levels, dtype=float)
+    target = np.log(levels)
+    lo = np.full(levels.shape, -x_max)
+    hi = np.full(levels.shape, x_max)
+    for _ in range(n_iter):
+        mid = 0.5 * (lo + hi)
+        below = log_Lambda(q, a, t, mid) < target
+        lo = np.where(below, mid, lo)
+        hi = np.where(below, hi, mid)
+    return 0.5 * (lo + hi)

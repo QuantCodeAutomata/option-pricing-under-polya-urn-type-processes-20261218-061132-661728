@@ -164,3 +164,23 @@ def implied_total_vol(price: float, S0: float, K: float) -> float:
         return float("nan")
     return float(brentq(lambda s: bs_call(S0, K, s) - price, 1e-10, 50.0, xtol=1e-14, rtol=1e-13, maxiter=500))
 
+
+
+def posterior_components(prior: Prior, t, x) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Posterior of the drift given X_t = x as a Gaussian mixture: weights pi_i, means mu_i, variances s_i^2 (shape x.shape + (m,))."""
+    x = np.asarray(x, dtype=float)
+    lc = _log_components(prior, t, x)
+    pi = np.exp(lc - logsumexp(lc, axis=-1, keepdims=True))
+    tt = np.asarray(t, dtype=float)[..., None]
+    den = 1.0 + prior.v * tt
+    mu = (prior.v * x[..., None] + prior.a) / den
+    return pi, mu, np.broadcast_to(prior.v / den, mu.shape)
+
+
+def posterior_expectation(prior: Prior, t, x, f, n_nodes: int = 60) -> np.ndarray:
+    """E[f(theta) | X_t = x] under the posterior Gaussian mixture, by Gauss-Hermite quadrature per component."""
+    z, wz = np.polynomial.hermite_e.hermegauss(n_nodes)
+    wz = wz / wz.sum()
+    pi, mu, s2 = posterior_components(prior, t, x)
+    theta = mu[..., None] + np.sqrt(s2)[..., None] * z
+    return np.sum(pi[..., None] * wz * f(theta), axis=(-2, -1))
